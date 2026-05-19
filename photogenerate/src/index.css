@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Anton', 'Bebas Neue', sans-serif;
+  overflow-x: hidden;
+}
+
+/* Custom cursor for interactive feel */
+.interactive-cursor {
+  cursor: pointer;
+}
+
+/* Prevent text selection during interaction */
+.no-select {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  -ms-user-select: none;
+  user-select: none;
+}
